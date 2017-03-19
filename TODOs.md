@@ -7,6 +7,7 @@
 - [ ] Auto-identify.
 - [ ] Measure ping.
 - [ ] CTCP auto replies.
+- [ ] Connection layers: SSL, proxies, etc.
 
 ## Protocol
 - [ ] CAP
