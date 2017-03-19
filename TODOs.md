@@ -1,10 +1,36 @@
 # TODOs
 
-## UI
+## Service
+- [ ] More thorough IO error handling.
+- [ ] Auto reconnect.
+- [ ] Autojoin.
+- [ ] Auto-identify.
+- [ ] Measure ping.
+- [ ] CTCP auto replies.
 
+## Protocol
+- [ ] CAP
+  - [ ] SASL
+    - [ ] PLAIN
+    - [ ] EXTERNAL
+    - [ ] BLOWFISH
+    - [ ] ecdsa
+  - [ ] account-notify
+  - [ ] extended-join
+- [ ] Tags
+  - [ ] server-time
+  - [ ] znc scrollback
+
+## UI
 - [ ] Use themes.
+  - [ ] User-editable themes?
 - [ ] Optimize the server list interface and unload the rename/delete dialog.
 - [ ] Use something more advanced than TextView in the scrollback.
   - [ ] Implement mIRC colors.
   - [ ] Implement copy/paste.
 - [ ] Use the header preference if a new enough SDK is available.
+- [ ] Nicklist actions
+- [ ] Use an actionbar to connect to servers, join channels, etc.
+- [ ] Add a channel list fragment on doubletap.
+- [ ] Add a channel list drawer on the left.
+- [ ] Adjust the shape of the interface on different device classes.
