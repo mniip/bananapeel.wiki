@@ -30,9 +30,14 @@
   - [ ] Implement mIRC colors.
   - [ ] Implement copy/paste.
 - [ ] Use the header preference if a new enough SDK is available.
-- [ ] Nicklist actions
+- [ ] Nicklist actions.
 - [ ] Use an actionbar to connect to servers, join channels, etc.
 - [ ] Add a channel list fragment on doubletap.
 - [ ] Add a channel list drawer on the left.
 - [ ] Adjust the shape of the interface on different device classes.
-- [ ] String XML files
+- [ ] String XML files.
+
+## Scripts
+- [ ] Pick a scripting language implementation.
+  - [ ] Implement server and text input hooks and bindings.
+  - [ ] Various interface hooks and bindings?
