@@ -1,5 +1,9 @@
 # TODOs
 
+## Code
+- [ ] Consistent constructor style (`this.field = field` and constructor vs initializer).
+- [ ] Split into multiple packages.
+
 ## Service
 - [ ] More thorough IO error handling.
 - [ ] Auto reconnect.
@@ -18,6 +22,7 @@
     - [ ] ecdsa
   - [ ] account-notify
   - [ ] extended-join
+  - [ ] multi-prefix
 - [ ] Tags
   - [ ] server-time
   - [ ] znc scrollback
