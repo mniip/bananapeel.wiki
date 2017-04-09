@@ -26,6 +26,7 @@
 - [ ] Tags
   - [ ] server-time
   - [ ] znc scrollback
+- [ ] Correct casemapping in string comparison everywhere
 
 ## UI
 - [ ] Use themes.
