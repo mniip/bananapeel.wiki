@@ -31,6 +31,7 @@
 - [ ] Correct casemapping in string comparison everywhere
 
 ## UI
+- [ ] Lock the nicklist drawer if the nicklist is null.
 - [ ] Use themes.
   - [ ] User-editable themes?
 - [ ] Optimize the server list interface and unload the rename/delete dialog.
