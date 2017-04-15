@@ -1,10 +1,10 @@
 # TODOs
 
 ## Code
-- [ ] Consistent constructor style (`this.field = field` and constructor vs initializer).
+- [x] Consistent constructor style (`this.field = field` and constructor vs initializer).
 - [x] Split into multiple packages.
 - [ ] Replace concrete implementations with interfaces when possible.
-- [ ] Implement proper constructors for android things.
+- [x] Implement proper constructors for android things.
 
 ## Service
 - [ ] More thorough IO error handling.
