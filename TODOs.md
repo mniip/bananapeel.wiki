@@ -39,6 +39,7 @@
 - [ ] Use something more advanced than TextView in the scrollback.
   - [X] Implement mIRC colors.
   - [ ] Implement copy/paste.
+  - [ ] Clickable links, nicks, and other on-screen metadata.
 - [ ] Use the header preference if a new enough SDK is available.
 - [ ] Nicklist actions.
 - [ ] Use an actionbar to connect to servers, join channels, etc.
