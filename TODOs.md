@@ -14,7 +14,7 @@
 - [ ] Measure ping.
 - [ ] CTCP auto replies.
 - [ ] Connection layers: SSL, proxies, etc.
-- [ ] Use objects (not String) for lines of text in the scrollback.
+- [x] Use objects (not String) for lines of text in the scrollback.
 
 ## Protocol
 - [ ] CAP
@@ -29,7 +29,7 @@
 - [ ] Tags
   - [ ] server-time
   - [ ] Some kind of znc integration for on-demand scrollback fetching.
-- [ ] Correct casemapping in string comparison everywhere.
+- [x] Correct casemapping in string comparison everywhere.
 
 ## UI
 - [ ] Lock the nicklist drawer if the nicklist is null.
