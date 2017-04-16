@@ -10,7 +10,7 @@
 - [ ] More thorough IO error handling.
 - [X] Auto reconnect.
 - [ ] Autojoin.
-- [ ] Auto-identify.
+- [x] Auto-identify.
 - [ ] Measure ping.
 - [ ] CTCP auto replies.
 - [ ] Connection layers: SSL, proxies, etc.
@@ -18,8 +18,8 @@
 
 ## Protocol
 - [x] CAP
-  - [ ] SASL
-    - [ ] PLAIN
+  - [x] SASL
+    - [x] PLAIN
     - [ ] EXTERNAL
     - [ ] BLOWFISH
     - [ ] ecdsa
