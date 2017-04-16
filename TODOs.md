@@ -17,7 +17,7 @@
 - [x] Use objects (not String) for lines of text in the scrollback.
 
 ## Protocol
-- [ ] CAP
+- [x] CAP
   - [ ] SASL
     - [ ] PLAIN
     - [ ] EXTERNAL
@@ -25,7 +25,7 @@
     - [ ] ecdsa
   - [ ] account-notify
   - [ ] extended-join
-  - [ ] multi-prefix
+  - [x] multi-prefix
 - [ ] Tags
   - [ ] server-time
   - [ ] Some kind of znc integration for on-demand scrollback fetching.
