@@ -8,7 +8,7 @@
 
 ## Service
 - [ ] More thorough IO error handling.
-- [ ] Auto reconnect.
+- [X] Auto reconnect.
 - [ ] Autojoin.
 - [ ] Auto-identify.
 - [ ] Measure ping.
