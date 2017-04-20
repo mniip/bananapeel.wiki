@@ -16,7 +16,9 @@
 - [x] Auto-identify.
 - [ ] Measure ping.
 - [ ] CTCP auto replies.
-- [ ] Connection layers: SSL, proxies, etc.
+- [x] Connection layers.
+  - [x] SSL.
+  - [ ] Proxies.
 - [x] Use objects (not String) for lines of text in the scrollback.
 
 ## Protocol
