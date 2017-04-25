@@ -15,7 +15,7 @@
 - [ ] Autojoin.
 - [x] Auto-identify.
 - [ ] Measure ping.
-- [ ] CTCP auto replies.
+- [x] CTCP auto replies.
 - [x] Connection layers.
   - [x] SSL.
   - [ ] Proxies.
