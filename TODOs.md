@@ -47,6 +47,7 @@
   - [ ] Clickable links, nicks, and other on-screen metadata.
 - [ ] Use the header preference if a new enough SDK is available.
 - [ ] Nicklist actions.
+- [ ] Hide/compress join/quit messages.
 - [ ] Use an actionbar to connect to servers, join channels, etc.
 - [ ] Add a channel list fragment on doubletap.
 - [ ] Add a channel list drawer on the left.
