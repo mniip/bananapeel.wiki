@@ -31,8 +31,8 @@
   - [ ] account-notify
   - [ ] extended-join
   - [x] multi-prefix
-- [ ] Tags
-  - [ ] server-time
+- [x] Tags
+  - [x] server-time
   - [ ] Some kind of znc integration for on-demand scrollback fetching.
 - [x] Correct casemapping in string comparison everywhere.
 
