@@ -53,7 +53,7 @@
 - [ ] Add a channel list drawer on the left.
 - [ ] Adjust the shape of the interface on different device classes.
 - [ ] String XML files.
-- [ ] Remove multiple savings of tabAdapter
+- [ ] Remove multiple savings of tabFragment
 
 ## Scripts
 - [ ] Pick a scripting language implementation.
