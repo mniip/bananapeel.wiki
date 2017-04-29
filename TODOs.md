@@ -10,8 +10,8 @@
 - [ ] Reproducible builds.
 
 ## Service
-- [ ] More thorough IO error handling.
-- [X] Auto reconnect.
+- [x] More thorough IO error handling.
+- [x] Auto reconnect.
 - [ ] Autojoin.
 - [x] Auto-identify.
 - [ ] Measure ping.
