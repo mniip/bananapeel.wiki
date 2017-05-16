@@ -3,7 +3,7 @@
 ## Code
 - [x] Consistent constructor style (`this.field = field` and constructor vs initializer).
 - [x] Split into multiple packages.
-- [ ] Replace concrete implementations with interfaces when possible.
+- [x] Replace concrete implementations with interfaces when possible.
 - [x] Implement proper constructors for android things.
 - [ ] Fix the makefile.
 - [ ] Build with Ant.
@@ -56,6 +56,6 @@
 - [ ] Remove multiple savings of tabFragment
 
 ## Scripts
-- [ ] Pick a scripting language implementation.
+- [x] Pick a scripting language implementation.
   - [ ] Implement server and text input hooks and bindings.
   - [ ] Various interface hooks and bindings?
