@@ -5,7 +5,7 @@
 - [x] Split into multiple packages.
 - [x] Replace concrete implementations with interfaces when possible.
 - [x] Implement proper constructors for android things.
-- [ ] Fix the makefile.
+- [x] Fix the makefile.
 - [ ] Build with Ant.
 - [ ] Reproducible builds.
 
