@@ -6,7 +6,7 @@
 - [x] Replace concrete implementations with interfaces when possible.
 - [x] Implement proper constructors for android things.
 - [x] Fix the makefile.
-- [ ] Build with Ant.
+- [x] Build with Gradle.
 - [ ] Reproducible builds.
 
 ## Service
@@ -45,6 +45,7 @@
   - [X] Implement mIRC colors.
   - [ ] Implement copy/paste.
   - [ ] Clickable links, nicks, and other on-screen metadata.
+    - [x] Links.
 - [ ] Use the header preference if a new enough SDK is available.
 - [ ] Nicklist actions.
 - [ ] Hide/compress join/quit messages.
